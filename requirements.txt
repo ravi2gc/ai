@@ -1,0 +1,10 @@
+flask
+flask-cors
+requests
+aiohttp
+numpy
+pillow
+openai>=1.0.0
+nest_asyncio
+huggingface_hub
+google-genai
